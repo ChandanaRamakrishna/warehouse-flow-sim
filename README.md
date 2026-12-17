@@ -1,6 +1,5 @@
-# Warehouse pick-pack flow: discrete-event simulation (synthetic)
+# Warehouse pick-pack flow: discrete-event simulation 
 
-**All data and parameters are invented. This is not any real company's operation.**
 
 ## Question
 In a pick (3 stations) -> pack (2 stations) flow, is it better to add a pick station or a pack station?
